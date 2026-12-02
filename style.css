@@ -1,0 +1,144 @@
+*{margin: 0;  
+ padding: 0;
+ box-sizing: border-box;}
+
+html {scroll-behavior: auto;}
+
+body {
+    background-color: #000000;
+    color: #E8E5DF;
+    font-family: serif, sans-serif;
+    line-height: 1.6;
+    text-align: justify;
+
+}
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 12px 28px;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff0000;
+    color:#ffffff;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background-color: #000000;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 10%;
+    background-color:#050505
+}
+
+.logo {
+    color: #fefcfc;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a {
+    color: #ffffffcc; 
+    transition: 0.3s;
+}
+.nav-links a.active{
+    color: #ff2f00;
+}
+.nav-links a:hover {
+    color: #ff0000;
+}
+
+section{
+    padding:100px 8%;
+    min-height: 50vh;
+}
+
+section h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 10%;
+    background-image:
+        linear-gradient(rgba(11, 11, 11, 0.72), rgba(17,17,17,0.72)),
+    url("me.jpg");
+    background-size: cover;
+    background-position: 20%;
+    background-repeat: no-repeat;
+}
+
+.hero .subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    color: #ff0000;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.hero .tagline {
+    font-size: 1.1rem;
+    color: #cccc;
+    margin: 0;   
+}
+.site-footer{
+    padding: 25px;
+    text-align: center;
+    color: #FFFFFF;
+    border-top: 1px solid #3333;
+}
+.site-footer a{
+    color: #fd0303
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    section {
+        padding: 70px 6%;
+    }
+}
